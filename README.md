@@ -1,0 +1,2 @@
+# servalChan-Discord
+サーバルちゃんBotのディスコード版
